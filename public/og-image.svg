@@ -1,0 +1,53 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background Navy Gradient -->
+  <rect width="1200" height="630" fill="#142B45"/>
+  <rect width="1200" height="630" fill="url(#bg-gradient)" opacity="0.8"/>
+  
+  <defs>
+    <radialGradient id="bg-gradient" cx="50%" cy="50%" r="70%">
+      <stop offset="0%" stop-color="#1D3A59" />
+      <stop offset="100%" stop-color="#142B45" />
+    </radialGradient>
+    <linearGradient id="gold-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D5A441" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D5A441"/>
+      <stop offset="100%" stop-color="#D5A441" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Pitch markings background decoration -->
+  <g opacity="0.08" stroke="#FFFFFF" stroke-width="2">
+    <rect x="250" y="80" width="700" height="470" rx="4"/>
+    <line x1="600" y1="80" x2="600" y2="550"/>
+    <circle cx="600" cy="315" r="90"/>
+    <circle cx="600" cy="315" r="4" fill="#FFFFFF"/>
+    <rect x="250" y="200" width="120" height="230"/>
+    <rect x="830" y="200" width="120" height="230"/>
+  </g>
+
+  <!-- Gold divider line -->
+  <line x1="100" y1="520" x2="1100" y2="520" stroke="url(#gold-line)" stroke-width="2"/>
+
+  <!-- Brand Shield -->
+  <g transform="translate(140, 160) scale(4.2)">
+    <path d="M20 2L36 7.5V20.5C36 31.8 29.2 39.8 20 44C10.8 39.8 4 31.8 4 20.5V7.5L20 2Z" fill="#1D3A59" stroke="#D5A441" stroke-width="1.8" stroke-linejoin="round" />
+    <path d="M20 5.2L33.2 9.8V20.5C33.2 29.8 27.5 36.8 20 40.5C12.5 36.8 6.8 29.8 6.8 20.5V9.8L20 5.2Z" fill="#176B4D" fill-opacity="0.3" />
+    <rect x="9.5" y="12" width="21" height="22" rx="1.5" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.85" />
+    <line x1="9.5" y1="23" x2="30.5" y2="23" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.85" />
+    <circle cx="20" cy="23" r="4.2" stroke="#D5A441" stroke-width="1.2" fill="#142B45" />
+    <circle cx="20" cy="23" r="1.2" fill="#FFFFFF" />
+    <polygon points="20,4.2 21.2,6.8 23.8,7.2 21.9,9 22.4,11.5 20,10.2 17.6,11.5 18.1,9 16.2,7.2 18.8,6.8" fill="#D5A441" />
+  </g>
+
+  <!-- Typography -->
+  <text x="360" y="240" font-family="'IBM Plex Sans', sans-serif" font-size="76" font-weight="700" fill="#FFFFFF" letter-spacing="2">RFSIS</text>
+  <rect x="620" y="185" width="165" height="42" rx="6" fill="#D5A441" fill-opacity="0.2" stroke="#D5A441" stroke-width="1.5"/>
+  <text x="702" y="213" font-family="'IBM Plex Sans', sans-serif" font-size="20" font-weight="700" fill="#D5A441" text-anchor="middle">FERWAFA</text>
+  
+  <text x="360" y="300" font-family="'IBM Plex Sans', sans-serif" font-size="32" font-weight="600" fill="#E9EFF3">Rwanda Football Financial Sustainability</text>
+  <text x="360" y="345" font-family="'IBM Plex Sans', sans-serif" font-size="32" font-weight="600" fill="#E9EFF3">Intelligence System</text>
+  <text x="360" y="410" font-family="'IBM Plex Sans', sans-serif" font-size="22" font-weight="400" fill="#B6C5D0">Official Club Licensing Compliance &amp; Financial Governance Platform</text>
+  
+  <text x="140" y="565" font-family="'IBM Plex Sans', sans-serif" font-size="18" font-weight="500" fill="#8C9CAE">FÉDÉRATION RWANDAISE DE FOOTBALL ASSOCIATION</text>
+  <text x="1060" y="565" font-family="'IBM Plex Sans', sans-serif" font-size="18" font-weight="600" fill="#D5A441" text-anchor="end">RWANDA PREMIER LEAGUE</text>
+</svg>

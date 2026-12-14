@@ -1,0 +1,225 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system — "Touchline"
+ * Navy structure, turf green actions, amber as the single signal colour.
+ * Font: IBM Plex Sans throughout.
+ */
+
+@theme inline {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-glow: var(--primary-glow);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+  --color-sky: var(--sky);
+  --color-sky-foreground: var(--sky-foreground);
+  --color-ai: var(--ai);
+  --color-ai-foreground: var(--ai-foreground);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-orange: var(--orange);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-ink: var(--ink);
+  --color-ink-foreground: var(--ink-foreground);
+}
+
+:root {
+  --radius: 0.375rem;
+  --background: #f4f6f8;
+  --foreground: #142b45;
+  --card: #ffffff;
+  --card-foreground: #142b45;
+  --popover: #ffffff;
+  --popover-foreground: #142b45;
+
+  --primary: #176b4d;
+  --primary-foreground: #ffffff;
+  --primary-glow: #22966b;
+
+  --secondary: #e6edf2;
+  --secondary-foreground: #1d3a59;
+  --muted: #e9edf1;
+  --muted-foreground: #5b6a7d;
+  --accent: #e4edf0;
+  --accent-foreground: #142b45;
+
+  --gold: #d5a441;
+  --gold-foreground: #2a1e00;
+  --sky: #1d3a59;
+  --sky-foreground: #ffffff;
+  --ai: #0b7482;
+  --ai-foreground: #ffffff;
+
+  --success: #22966b;
+  --warning: #e9a23b;
+  --orange: #e06a2c;
+  --destructive: #dc4545;
+  --destructive-foreground: #ffffff;
+
+  --border: #e1e6eb;
+  --input: #cdd5dd;
+  --ring: #176b4d;
+
+  --ink: #142b45;
+  --ink-foreground: #e9eff3;
+
+  --chart-1: #176b4d;
+  --chart-2: #d5a441;
+  --chart-3: #1d3a59;
+  --chart-4: #22966b;
+  --chart-5: #e06a2c;
+
+  --sidebar: #142b45;
+  --sidebar-foreground: #b6c5d0;
+  --sidebar-primary: #d5a441;
+  --sidebar-primary-foreground: #2a1e00;
+  --sidebar-accent: #1d3a59;
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #2a4666;
+  --sidebar-ring: #d5a441;
+
+  /* Flat fills only — kept under the old names so every module inherits the new look */
+  --gradient-pitch: #176b4d;
+  --gradient-ai: #0b7482;
+  --gradient-ink: #142b45;
+  --gradient-gold: #d5a441;
+  --shadow-soft: 0 1px 0 rgb(18 38 58 / 0.04);
+  --shadow-elevated: 0 6px 18px -8px rgb(18 38 58 / 0.28);
+  --shadow-ai: none;
+}
+
+.dark {
+  --background: #0e1c2a;
+  --foreground: #e9eff3;
+  --card: #14283a;
+  --card-foreground: #e9eff3;
+  --popover: #14283a;
+  --popover-foreground: #e9eff3;
+  --primary: #3f9a68;
+  --primary-foreground: #06170e;
+  --secondary: #1c3850;
+  --secondary-foreground: #e9eff3;
+  --muted: #1a3246;
+  --muted-foreground: #9db0bd;
+  --accent: #1c3850;
+  --accent-foreground: #e9eff3;
+  --destructive: #e0614f;
+  --destructive-foreground: #ffffff;
+  --border: rgb(255 255 255 / 11%);
+  --input: rgb(255 255 255 / 16%);
+  --ring: #3f9a68;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: 0;
+    font-weight: 600;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@utility bg-gradient-pitch { background-image: none; background-color: var(--gradient-pitch); }
+@utility bg-gradient-ai { background-image: none; background-color: var(--gradient-ai); }
+@utility bg-gradient-ink { background-image: none; background-color: var(--gradient-ink); }
+@utility bg-gradient-gold { background-image: none; background-color: var(--gradient-gold); }
+@utility text-gradient-ai { color: var(--ai); }
+@utility shadow-soft { box-shadow: var(--shadow-soft); }
+@utility shadow-elevated { box-shadow: var(--shadow-elevated); }
+@utility shadow-ai { box-shadow: none; }
+@utility font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+}
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+/* Mown-turf stripes, used as a quiet texture on dark surfaces */
+@utility pitch-lines {
+  background-image: repeating-linear-gradient(90deg, rgb(255 255 255 / 0.035) 0 44px, transparent 44px 88px);
+}
+
+@keyframes ai-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+@keyframes ai-scan {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(250%); }
+}
+@keyframes fade-up {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@utility animate-ai-pulse { animation: ai-pulse 1.6s ease-in-out infinite; }
+@utility animate-ai-scan { animation: ai-scan 1.4s ease-in-out infinite; }
+@utility animate-fade-up { animation: fade-up 0.3s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
